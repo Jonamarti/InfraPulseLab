@@ -52,3 +52,11 @@ Los encoders se implementan de forma independiente. Los códigos de consumo sele
 - Posible integración con AsistenteDomestico.
 
 Licencia del proyecto pendiente de decisión.
+
+### Biblioteca local «Mis mandos» (primer corte, issue #2)
+
+Abre **Mis mandos**, pulsa **Crear mando vacío**, elige un nombre y de 1 a 16 botones, y confirma con **Guardar**. La lista muestra los botones y si tienen una señal guardada; en este corte los mandos nuevos no tienen ninguna. Cancelar el diálogo o abrir la biblioteca no crea un mando ni transmite. La edición y asignación aún no están disponibles en esta pantalla.
+
+El archivo de biblioteca se guarda por separado de los perfiles TV/Vela. Si no puede leerse o es inválido, no hay opción de sobrescribirlo desde esta pantalla. Ante conflicto o error de guardado, revisa la lista antes de intentar guardar otra vez.
+
+Prueba manual pendiente en Android (sin utilizar el emisor): abre la biblioteca en un perfil de prueba, cancela un alta y verifica que no cambia la lista; crea un mando de cuatro botones, cierra y vuelve a abrir la app para comprobarlo; valida que las pantallas TV/Vela no hayan cambiado. Repite con portadora no disponible o en un dispositivo sin emisor; la biblioteca no lo requiere. Esta prueba no valida emisión, recepción ni aparatos.
