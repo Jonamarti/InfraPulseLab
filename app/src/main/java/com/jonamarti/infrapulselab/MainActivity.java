@@ -3,6 +3,7 @@ package com.jonamarti.infrapulselab;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.content.Context;
+import android.content.Intent;
 import android.content.SharedPreferences;
 import android.hardware.ConsumerIrManager;
 import android.os.Bundle;
@@ -58,6 +59,10 @@ public final class MainActivity extends Activity {
         button(nav,"TV",()->switchScreen(0),false);
         button(nav,"Vela",()->switchScreen(1),false);
         button(nav,"Laboratorio",()->switchScreen(2),false);
+        button(root,"Mis mandos",()->{
+            if(job==null) startActivity(new Intent(this,CustomRemotesActivity.class));
+            else toast("Detén primero la transmisión");
+        },false);
         ScrollView scroll=new ScrollView(this);
         root.addView(scroll,new LinearLayout.LayoutParams(-1,0,1));
         body=column(); scroll.addView(body);
